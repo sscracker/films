@@ -1,3 +1,3 @@
 # Мои фильмы
 
-Оценки, впечатления и очередь на просмотр. Сайт: https://sscracker.github.io/films/
+Оценки, впечатления и что посмотреть. Сайт: https://sscracker.github.io/films/
